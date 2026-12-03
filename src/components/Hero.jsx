@@ -1,6 +1,6 @@
 import { useRef, useState, useCallback } from 'react';
-import OtterIcon from './OtterIcon';
-import Projects from './Projects';
+import OtterIcon from './OtterIcon/OtterIcon';
+import Projects from './Projects/Projects';
 
 export default function Portfolio() {
   const topRef = useRef(null);
@@ -52,13 +52,16 @@ export default function Portfolio() {
         <section className="fgl-hero">
           <p className={`fgl-hint${hovering ? ' is-hidden' : ''}`}>pasa el cursor</p>
         </section>
-      </div>
+      </div> {/* */}
+
+      <hr className="fgl-divider" /> {/* */}
 
       <Projects />
 
       <footer id="contacto" className="fgl-footer">
         © 2026 Felipe Gutiérrez Leyton
       </footer>
+
     </div>
   );
 }

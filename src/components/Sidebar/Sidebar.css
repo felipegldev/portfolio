@@ -1,0 +1,131 @@
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 130px;
+  height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+
+  background: var(--ocean-sidebar);
+  border-right: 1px solid var(--border-subtle);
+
+  z-index: 1000;
+}
+
+/* BRAND */
+
+.sidebar-brand {
+  min-height: 180px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  background: var(--ocean-sidebar);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.sidebar-otter {
+  width: 76px;
+  height: 76px;
+  object-fit: contain;
+}
+
+.sidebar-brand h2 {
+  color: var(--text-primary);
+  font-family: var(--font-heading);
+  font-size: 17px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.sidebar-brand span {
+  color: var(--text-secondary);
+  font-size: 10px;
+  text-align: center;
+}
+
+/* NAVIGATION */
+
+.sidebar-navigation {
+  display: flex;
+  flex-direction: column;
+  margin-top: auto;
+  margin-bottom: auto;
+}
+
+.sidebar-link {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+
+  min-height: 51px;
+  padding: 0 12px;
+
+  color: var(--text-secondary);
+  text-decoration: none;
+  font-size: 12px;
+
+  border-top: 1px solid var(--border-subtle);
+
+  transition:
+    color var(--transition-fast),
+    background var(--transition-fast);
+}
+
+.sidebar-link:last-child {
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.sidebar-link:hover {
+  color: var(--text-primary);
+  background: rgba(117, 214, 195, 0.06);
+}
+
+/* ACTIVE */
+
+.sidebar-link.active {
+  color: var(--ocean-light);
+  background: rgba(117, 214, 195, 0.08);
+  font-weight: 600;
+}
+
+.sidebar-link-indicator {
+  position: absolute;
+  left: 0;
+  top: 0;
+
+  width: 3px;
+  height: 100%;
+
+  background: transparent;
+  transition: background var(--transition-fast);
+}
+
+.sidebar-link:hover .sidebar-link-indicator,
+.sidebar-link.active .sidebar-link-indicator {
+  background: var(--ocean-light);
+}
+
+/* FOOTER */
+
+.sidebar-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  gap: 5px;
+  padding: 20px 5px;
+
+  color: var(--text-secondary);
+  opacity: 0.65;
+  font-family: var(--font-mono);
+  font-size: 9px;
+  text-align: center;
+}

@@ -1,0 +1,48 @@
+:root {
+  /* =========================
+     DEEP OCEAN PALETTE
+  ========================= */
+
+  --ocean-background: #092C36;
+  --ocean-sidebar: #061F27;
+  --ocean-surface: #105563;
+
+  --ocean-turquoise: #168B8A;
+  --ocean-light: #75D6C3;
+
+  /* =========================
+     OTTER IDENTITY
+  ========================= */
+
+  --otter-brown: #986B49;
+  --otter-sand: #E8D7BE;
+
+  /* =========================
+     TEXT
+  ========================= */
+
+  --text-primary: #F2F5F0;
+  --text-secondary: #A7C1BD;
+
+  /* =========================
+     BORDERS
+  ========================= */
+
+  --border-subtle: rgba(117, 214, 195, 0.12);
+  --border-active: rgba(117, 214, 195, 0.4);
+
+  /* =========================
+     TYPOGRAPHY
+  ========================= */
+
+  --font-heading: 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* =========================
+     TRANSITIONS
+  ========================= */
+
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.35s ease;
+}

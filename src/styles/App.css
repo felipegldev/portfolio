@@ -1,0 +1,260 @@
+/* MAIN LAYOUT */
+
+.portfolio-layout {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.portfolio-content {
+  width: calc(100% - 130px);
+  height: 100vh;
+  margin-left: 130px;
+
+  overflow-y: auto;
+  overflow-x: hidden;
+
+  scroll-behavior: smooth;
+  overscroll-behavior-y: contain;
+}
+
+/* SCROLLBAR */
+
+.portfolio-content::-webkit-scrollbar {
+  width: 7px;
+}
+
+.portfolio-content::-webkit-scrollbar-track {
+  background: var(--ocean-background);
+}
+
+.portfolio-content::-webkit-scrollbar-thumb {
+  background: var(--ocean-turquoise);
+  border-radius: 10px;
+}
+
+.portfolio-content::-webkit-scrollbar-thumb:hover {
+  background: var(--ocean-light);
+}
+
+
+/* HOME */
+
+.home-section {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  padding: 5rem 8%;
+  background: var(--ocean-background);
+}
+
+.home-content {
+  position: relative;
+  z-index: 2;
+  max-width: 850px;
+}
+
+.home-eyebrow {
+  display: inline-block;
+  margin-bottom: 2rem;
+  color: var(--ocean-light);
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.8rem;
+  letter-spacing: 0.18em;
+}
+
+.home-title {
+  margin: 0;
+  color: var(--text-primary);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(2.8rem, 6vw, 5.5rem);
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.055em;
+}
+
+.home-title span {
+  display: block;
+  color: var(--ocean-light);
+}
+
+.home-subtitle {
+  margin: 1.5rem 0 1rem;
+  color: var(--text-primary);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(1.1rem, 2vw, 1.5rem);
+  font-weight: 400;
+}
+
+.home-description {
+  max-width: 580px;
+  color: var(--text-secondary);
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.home-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 2.5rem;
+}
+
+.home-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0.8rem 1.5rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: 0.25s ease;
+}
+
+.home-button-primary {
+  background: var(--ocean-turquoise);
+  color: var(--text-primary);
+}
+
+.home-button-primary:hover {
+  background: var(--ocean-light);
+  color: var(--ocean-background);
+}
+
+.home-button-secondary {
+  border: 1px solid var(--border-active);
+  color: var(--ocean-light);
+}
+
+.home-button-secondary:hover {
+  background: rgba(117, 214, 195, 0.08);
+}
+
+.home-decoration {
+  position: absolute;
+  right: 7%;
+  bottom: 8%;
+  color: rgba(117, 214, 195, 0.045);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(8rem, 20vw, 19rem);
+  font-weight: 700;
+  line-height: 1;
+  pointer-events: none;
+  user-select: none;
+}
+
+@media (max-width: 768px) {
+  .home-section {
+    padding: 4rem 7%;
+  }
+
+  .home-title {
+    font-size: clamp(2.5rem, 10vw, 4rem);
+  }
+
+  .home-decoration {
+    right: 5%;
+    bottom: 5%;
+  }
+}
+
+/* ABOUT */
+
+.about-section {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  box-sizing: border-box;
+
+  display: flex;
+  align-items: center;
+
+  padding: 5rem 8%;
+  overflow: hidden;
+
+  background: var(--ocean-background);
+}
+
+.about-content {
+  position: relative;
+  z-index: 2;
+
+  max-width: 850px;
+}
+
+.about-eyebrow {
+  display: inline-block;
+  margin-bottom: 2rem;
+
+  color: var(--ocean-light);
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  letter-spacing: 0.18em;
+}
+
+.about-title {
+  margin: 0;
+
+  color: var(--text-primary);
+  font-family: var(--font-heading);
+  font-size: clamp(2.5rem, 5vw, 4.5rem);
+  font-weight: 600;
+  line-height: 1.12;
+  letter-spacing: -0.045em;
+}
+
+.about-title span {
+  display: block;
+  color: var(--ocean-light);
+}
+
+.about-description {
+  max-width: 620px;
+  margin-top: 2rem;
+}
+
+.about-description p {
+  margin: 0 0 1.2rem;
+
+  color: var(--text-secondary);
+  font-size: 1rem;
+  line-height: 1.9;
+}
+
+.about-highlight {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 2.5rem;
+}
+
+.about-highlight-line {
+  width: 42px;
+  height: 2px;
+  flex-shrink: 0;
+
+  background: var(--ocean-light);
+}
+
+.about-highlight p {
+  margin: 0;
+
+  color: var(--text-primary);
+  font-family: var(--font-heading);
+  font-size: 1rem;
+}
+
+@media (max-width: 768px) {
+  .about-section {
+    padding: 4rem 7%;
+  }
+
+  .about-title {
+    font-size: clamp(2.2rem, 9vw, 3.5rem);
+  }
+}

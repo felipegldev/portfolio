@@ -1,4 +1,4 @@
-import { PROJECTS } from '../data/project';
+import { PROJECTS } from '../../data/project';
 import ProjectCard from './ProjectCard';
 
 export default function Projects() {
